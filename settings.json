@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "AFK Bot(cınar)",
   "bot-account": {
-    "username": "PerzaanLive",
-    "password": "",
+    "username": "BOT_1",
+    "password": "king34431",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "InteraSMP.aternos.me:40115",
+    "port": 40115,
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
