@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "InteraSMP.aternos.me:40115",
+    "ip": "InteraSMP.aternos.me",
     "port": 40115,
     "version": "1.21.11"
   },
